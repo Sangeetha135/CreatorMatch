@@ -1,0 +1,56 @@
+.follow-button {
+    min-width: 120px;
+    font-weight: 600;
+    text-transform: none;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.follow-button.small {
+    min-width: 80px;
+    font-size: 0.75rem;
+    border-radius: 20px;
+}
+
+.follow-button.follow {
+    background-color: #2196f3;
+    color: white;
+    box-shadow: 0 2px 8px rgba(33, 150, 243, 0.3);
+}
+
+.follow-button.follow:hover {
+    background-color: #1976d2;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(33, 150, 243, 0.4);
+}
+
+.follow-button.small.follow:hover {
+    transform: translateY(-0.5px);
+    box-shadow: 0 2px 8px rgba(33, 150, 243, 0.4);
+}
+
+.follow-button.following {
+    border-color: #2196f3;
+    color: #2196f3;
+    background-color: transparent;
+}
+
+.follow-button.following:hover {
+    background-color: rgba(33, 150, 243, 0.04);
+    border-color: #1976d2;
+    color: #1976d2;
+}
+
+.follow-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .follow-button {
+        min-width: 100px;
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+}

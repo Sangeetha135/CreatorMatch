@@ -1,0 +1,156 @@
+.follow-list-container {
+    margin-top: 24px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.follow-list-container.follow-list-embedded {
+    margin-top: 0;
+}
+
+.follow-tabs .MuiTabs-root {
+    background-color: #f5f5f5;
+}
+
+.follow-tab {
+    font-weight: 600;
+    text-transform: none;
+    font-size: 16px;
+}
+
+.follow-content {
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.follow-list {
+    padding: 0;
+}
+
+.follow-list-item {
+    padding: 16px 20px;
+    transition: background-color 0.2s ease;
+}
+
+.follow-list-item:hover {
+    background-color: #f8f9fa;
+}
+
+.user-avatar {
+    width: 50px;
+    height: 50px;
+    font-weight: 600;
+}
+
+.user-info {
+    flex: 1;
+    margin-left: 16px;
+}
+
+.user-primary-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 4px;
+}
+
+.user-name {
+    font-weight: 600;
+    color: #333;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.user-name:hover {
+    color: #2196f3;
+    text-decoration: underline;
+}
+
+.role-chip {
+    font-size: 12px;
+    height: 20px;
+}
+
+.role-chip.brand {
+    background-color: #e3f2fd;
+    color: #1976d2;
+}
+
+.role-chip.influencer {
+    background-color: #f3e5f5;
+    color: #7b1fa2;
+}
+
+.user-secondary-info {
+    margin-top: 4px;
+}
+
+.user-bio {
+    color: #666;
+    margin-bottom: 4px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.follow-action {
+    margin-left: 16px;
+}
+
+.loading-container,
+.error-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    gap: 16px;
+}
+
+.empty-state {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .follow-list-item {
+        padding: 12px 16px;
+    }
+    
+    .user-avatar {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .user-info {
+        margin-left: 12px;
+    }
+    
+    .user-primary-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+    
+    .follow-action {
+        margin-left: 8px;
+    }
+    
+    .follow-content {
+        max-height: 400px;
+    }
+}
+
+@media (max-width: 480px) {
+    .follow-list-item {
+        padding: 10px 12px;
+    }
+    
+    .user-bio {
+        font-size: 13px;
+    }
+}

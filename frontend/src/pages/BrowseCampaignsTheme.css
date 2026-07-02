@@ -1,0 +1,38 @@
+/* Creator Browse Campaigns — page background (lavender / sky + bokeh) */
+.browse-creators-root {
+  position: relative;
+  min-height: calc(100vh - 60px);
+  width: 100%;
+  margin: 0;
+  overflow-x: hidden;
+  /* Opaque gradient so it covers the app shell’s default grey */
+  background-color: #e8f0fb;
+  background-image: linear-gradient(
+    165deg,
+    #f0e8ff 0%,
+    #e8f4ff 35%,
+    #ddeef9 70%,
+    #e6f0ff 100%
+  );
+}
+
+/* Soft bokeh orbs layered on top */
+.browse-creators-root::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255, 255, 255, 0.85) 0%, transparent 42%),
+    radial-gradient(circle at 88% 12%, rgba(255, 255, 255, 0.55) 0%, transparent 38%),
+    radial-gradient(circle at 70% 75%, rgba(255, 255, 255, 0.5) 0%, transparent 45%),
+    radial-gradient(circle at 25% 80%, rgba(230, 240, 255, 0.7) 0%, transparent 40%),
+    radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.25) 0%, transparent 50%);
+  opacity: 0.95;
+}
+
+.browse-creators-inner {
+  position: relative;
+  z-index: 1;
+}
